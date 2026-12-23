@@ -7,6 +7,14 @@ send readings to an HTTP or MQTT cloud backend.
 For tool installation, ESP-IDF setup, build dependencies, and flashing details,
 see [DEPENDENCIES.md](DEPENDENCIES.md).
 
+## System architecture
+
+![Load Cell Monitor system architecture](load_cell_architecture.png)
+
+The architecture diagram covers the physical sensing chain, ESP32 firmware,
+local browser dashboard, Wi-Fi/STA and AP paths, HTTP/MQTT cloud publishing,
+NVS persistence, boot sequence, REST API, and build/flash configuration.
+
 ## 1. Product behavior
 
 At startup the ESP32:
