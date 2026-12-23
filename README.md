@@ -33,6 +33,10 @@ requests are queued to that task.
 
 ## 2. Hardware connections
 
+### Wiring diagram
+
+![Load Cell Monitor wiring diagram](load_cell_wiring.png)
+
 ### HX711 to ESP32
 
 | HX711 | ESP32 |
