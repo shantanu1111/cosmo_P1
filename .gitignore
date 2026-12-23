@@ -1,0 +1,29 @@
+# ESP-IDF generated build output
+build/
+managed_components/
+dependencies.lock
+
+# ESP-IDF generated configuration backup
+sdkconfig.old
+
+# Local editor and tool settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Generated firmware and debug artifacts
+*.bin
+*.elf
+*.map
+*.log
+
+# Redundant source archives
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
+Thumbs.db
